@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LuxeBeauty – Bookings</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="bookings.css" />
+    <!-- Add type="module" so we can use import in JS -->
+    <script type="module" defer src="bookings.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container header-container">
+        <a href="#" class="logo">Luxe<span>Beauty</span></a>
+        <div class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="service.html">Products</a></li>
+            <li><a href="bookings.html">Bookings</a></li>
+            
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <h1>Luxury Nails & Hair Styling</h1>
+        <p>Where Beauty Meets Confidence</p>
+        <a href="#booking" class="btn">Book Your Appointment</a>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section" id="booking">
+      <div class="container">
+        <p class="section-title">Book Your Appointment</p>
+        <form id="bookingForm" class="booking-form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required />
+          </div>
+
+          <div class="form-group">
+            <label for="service">Choose Service</label>
+            <select id="service" name="service" required>
+              <option value="">-- Select a Service --</option>
+              <option value="Nails">Nails</option>
+              <option value="Hair">Hair</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Notes</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Write here..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn">Submit Booking</button>
+        </form>
+        <div id="toast" class="toast hidden"></div>
+
+        <div id="successMessage" class="success-message hidden">
+          ✅ Your booking has been submitted successfully!
+        </div>
+      </div>
+    </section>
+
+    <!DOCTYPE html>
+
+<body class="bg-pink-50 text-gray-800">
+
+  <!-- ✅ Contact Section -->
+  <section class="py-12 px-6 md:px-20 bg-white shadow-lg rounded-2xl max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold text-center text-red-600 mb-8">Get in Touch</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+      <!-- Contact Form -->
+      <form class="space-y-5">
+        <input type="text" placeholder="Full Name" class="w-full p-3 border rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-400">
+        <input type="email" placeholder="Email Address" class="w-full p-3 border rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-400">
+        <textarea placeholder="Your Message" rows="5" class="w-full p-3 border rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-400"></textarea>
+        <button type="submit" class="w-full bg-orange-600 hover:bg-pink-600 text-white py-3 rounded-xl transition">Send Message</button>
+      </form>
+
+      <!-- Contact Info -->
+      <div class="flex flex-col justify-center space-y-6">
+        <div>
+          <h3 class="text-xl font-semibold text-red-600">Visit Us</h3>
+          <p>No. 23 Beauty Avenue, Benin City, Edo State</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-red-600">Call Us</h3>
+          <p>+234 903 234 2691</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-red-600">Follow Us</h3>
+          <div class="flex space-x-4 mt-2">
+            <!-- WhatsApp -->
+            <a href="https://wa.me/2349073434042" target="_blank" class="text-green-500 text-3xl hover:scale-110 transition">
+              <i class="ri-whatsapp-fill"></i>
+            </a>
+            <!-- Instagram -->
+            <a href="https://instagram.com" target="_blank" class="text-pink-500 text-3xl hover:scale-110 transition">
+              <i class="ri-instagram-fill"></i>
+            </a>
+            <!-- Facebook -->
+            <a href="https://facebook.com" target="_blank" class="text-blue-600 text-3xl hover:scale-110 transition">
+              <i class="ri-facebook-circle-fill"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-container">
+          <div class="footer-col">
+            <h4>Luxe Beauty</h4>
+            <p>
+              Providing luxury nail and hair services since 2015. Our mission is
+              to help you look and feel your most beautiful self.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#booking">Book Now</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Manicures</a></li>
+              <li><a href="#services">Pedicures</a></li>
+              <li><a href="#services">Hair Styling</a></li>
+              <li><a href="#services">Hair Coloring</a></li>
+              <li><a href="#services">Nail Extensions</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> no 23, obasuyi street
+              </li>
+              <li><i class="fas fa-phone"></i> (+234) 9073434042</li>
+              <li><i class="fas fa-envelope"></i> ifeoluwanasrat.gmail.com</li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2025 Luxe Beauty. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

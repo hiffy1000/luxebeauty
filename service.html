@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeBeauty | Luxury Nails & Hair</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="service.css">
+</head>
+<body>
+    <!-- Loading Spinner - FIXED -->
+    <div class="loading-spinner">
+        <div class="spinner"></div>
+        <p class="loading-text">Loading LuxeBeauty Products...</p>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">Luxe<span class="col">Beauty</span></a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="#" class="nav-link">Products</a></li>
+                    <li><a href="index.html#services" class="nav-link">services</a></li>
+                    <li><a href="#gallery " class="nav-link">Gallery</a></li>
+                    <li><a href="bookings.html" class="nav-link">Bookings</a></li>
+                    
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">LuxeBeauty – Luxury Nails & Hair You Deserve</h1>
+            <p class="hero-subtitle">Discover our premium collection.</p>
+            <a href="#products" class="btn">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- Filter & Search Section -->
+    <section class="filter-section" id="products">
+        <div class="container filter-container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nails">Nails</button>
+                <button class="filter-btn" data-filter="hair">Hair</button>
+            </div>
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Search products...">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="nails">
+                    <div class="product-image">
+                        <img src="https://thumbs.dreamstime.com/b/delicate-french-tip-acrylic-nails-timeless-elegance-captured-soft-ambient-drone-photography-exquisitely-manicured-french-tip-374263553.jpg" alt="French Tip Nails" loading="lazy">
+                        <div class="product-overlay">
+                            <a href="#" class="view-btn">View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">French Tip Nails</h3>
+                        <p class="product-desc">Elegant and timeless French tip design with a modern twist.</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="hair">
+                    <div class="product-image">
+                        <img src="https://t3.ftcdn.net/jpg/10/08/44/34/360_F_1008443493_8YcQKN8fu9vHUESDpOiGTHBddufsqdFw.jpg" alt="Luxury Wig 001" loading="lazy">
+                        <div class="product-overlay">
+                            <a href="#" class="view-btn">View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Luxury Wig 001</h3>
+                        <p class="product-desc">Premium synthetic wig with natural look and comfortable fit.</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="nails">
+                    <div class="product-image">
+                        <img src="https://t3.ftcdn.net/jpg/16/57/38/18/360_F_1657381847_l8fH4zs4R2auG8IWSeKFUHTBOA6xwsAM.jpg" alt="Crystal Nail Art" loading="lazy">
+                        <div class="product-overlay">
+                            <a href="#" class="view-btn">View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Crystal Nail Art</h3>
+                        <p class="product-desc">Luxurious crystal embellishments on a glossy finish.</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="hair">
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/71Ie0TMlScL.jpg" alt="Braided Wig" loading="lazy">
+                        <div class="product-overlay">
+                            <a href="#" class="view-btn">View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Braided Wig</h3>
+                        <p class="product-desc">Beautiful box braids wig with natural hairline.</p>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="nails">
+                    <div class="product-image">
+                        <img src="https://img.freepik.com/premium-photo/woman-with-red-nails-that-says-i-love-you_666353-743.jpg?w=360" alt="Gel Nails" loading="lazy">
+                        <div class="product-overlay">
+                            <a href="#" class="view-btn">View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Gel Nails</h3>
+                        <p class="product-desc">Long-lasting gel nails with glossy finish.</p>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="hair">
+                    <div class="product-image">
+                        <img src="https://img.kwcdn.com/product/Fancyalgo/VirtualModelMatting/5f06a4008e89a0bb72ed11aa69076f13.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp" alt="Curly Hair Extensions" loading="lazy">
+                        <div class="product-overlay">
+                            <a href="#" class="view-btn">View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Curly Hair Extensions</h3>
+                        <p class="product-desc">Premium quality curly hair extensions for volume and length.</p>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="nails">
+                    <div class="product-image">
+                        <img src="https://thumbs.dreamstime.com/b/black-halloween-bat-nail-art-matte-almond-nails-all-hallows-eve-samhain-spooky-holiday-season-fall-festival-celebration-371125728.jpg" alt="Matte Nails" loading="lazy">
+                        <div class="product-overlay">
+                            <a href="#" class="view-btn">View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Matte Nails</h3>
+                        <p class="product-desc">Sophisticated matte finish with elegant design.</p>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-category="hair">
+                    <div class="product-image">
+                        <img src="https://media.istockphoto.com/id/860020808/photo/perfect-woman-fashion-model-with-long-healthy-hair-and-makeup-beauty-salon-background.jpg?s=612x612&w=0&k=20&c=We2AdXlYHNheZNelqBF2PwMM4NrSVsEo63bv3LMbtfQ=" alt="Straight Hair Wig" loading="lazy">
+                        <div class="product-overlay">
+                            <a href="#" class="view-btn">View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Straight Hair Wig</h3>
+                        <p class="product-desc">Sleek and straight premium quality wig.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Gallery Section -->
+<section class="gallery-section">
+  <div class="container">
+    <h2 class="gallery-title">LuxeBeauty Gallery</h2>
+    <div class="gallery-grid">
+      <!-- Image 1 -->
+      <div class="gallery-item">
+        <img src="https://media.istockphoto.com/id/2184745563/photo/professional-beauty-treatments-in-a-relaxing-spa-setting.jpg?s=612x612&w=0&k=20&c=l93H41uNG_mELC4sqvVNbA62T4txs8DqtUyKyhF4lSs=" alt="French Tip Nails" onclick="openLightbox(0)">
+      </div>
+      <!-- Image 2 -->
+      <div class="gallery-item">
+        <img src="https://media.istockphoto.com/id/464378227/photo/friends-getting-pedicures.jpg?s=612x612&w=0&k=20&c=BXKZirzs1mIHf2RJR7NN_mEC010lj5l1ArVcluYCxqE=" alt="Luxury Hair" onclick="openLightbox(1)">
+      </div>
+      <!-- Image 3 -->
+      <div class="gallery-item">
+        <img src="https://www.shutterstock.com/image-photo/manicure-pedicure-beauty-salon-security-260nw-1742109179.jpg" alt="Nail Art Design" onclick="openLightbox(2)">
+      </div>
+      <!-- Image 4 -->
+      <div class="gallery-item">
+        <img src="https://media.istockphoto.com/id/825145954/photo/two-pretty-women-doing-manicure.jpg?s=612x612&w=is&k=20&c=0oUpZwTkvGGONz8s-XpSvqHirO_fKn9y_lia3Yj0PKc=" alt="Hair Extension" onclick="openLightbox(3)">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+ <!-- Special Offer Banner -->
+    <section class="offer-banner">
+        <div class="container offer-content">
+            <h2 class="offer-title">Special Limited Time Offer</h2>
+            <p class="offer-text">20% Off All Braided Wigs This Month – Limited Time Only</p>
+            <a href="#" class="btn-card">Shop Now</a>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <h3 class="footer-logo">LuxeBeauty</h3>
+                    <p class="footer-desc">Providing premium quality nails and hair products to help you look and feel your best.</p>
+                </div>
+                <div class="footer-contact">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="contact-list">
+                        <li class="contact-item">
+                            <i class="fas fa-phone contact-icon"></i>
+                            <span>(+234) 9073434042</span>
+                        </li>
+                        <li class="contact-item">
+                            <i class="fas fa-envelope contact-icon"></i>
+                            <span>luxebeauty@gmail.com</span>
+                        </li>
+                        <li class="contact-item">
+                            <i class="fab fa-whatsapp contact-icon"></i>
+                            <span>(+234) 9073434042</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4 class="footer-heading">Follow Us</h4>
+                    <div class="social-list">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 LuxeBeauty. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox">
+        <div class="lightbox-content">
+            <img src="" alt="" class="lightbox-img">
+            <div class="lightbox-close">
+                <i class="fas fa-times"></i>
+            </div>
+            <div class="lightbox-control prev">
+                <i class="fas fa-chevron-left"></i>
+            </div>
+            <div class="lightbox-control next">
+                <i class="fas fa-chevron-right"></i>
+            </div>
+    </div>
+
+    
+    <script src="service.js"></script>
+
+</body>
+</html>
